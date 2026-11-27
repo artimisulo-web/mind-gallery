@@ -587,6 +587,11 @@ img{ max-width:100%; }
 .modal__close{ margin-top:20px; min-height:48px; background:#2B2A28; }
 
 /* ── 큰 화면 보정 ─────────────────────────────────────────── */
+@media (min-width:700px){
+  .screen--home{ max-width:900px; }
+  .home-head{ max-width:560px; }
+}
+
 @media (min-width:600px){
   .screen{ padding-left:28px; padding-right:28px; }
   .screen--home{ padding-top:64px; }
