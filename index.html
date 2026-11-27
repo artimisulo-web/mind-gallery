@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF8F5">
 <title>마음미술관 — 오늘의 그림 한 점</title>
-<meta name="description" content="지금 마음과 닿는 명화 한 점을 골라, 짧은 큐레이션과 함께 보여 드려요.">
+<meta name="description" content="여덟 가지 마음에 맞춰 매일 바뀌는 퍼블릭 도메인 명화 40점을, 짧은 큐레이션과 함께 보여 드려요.">
 <meta property="og:title" content="마음미술관 — 오늘의 그림 한 점">
 <meta property="og:description" content="지금 마음과 닿는 그림 한 점을 골라드려요.">
 <meta property="og:type" content="website">
@@ -22,7 +22,10 @@
   <!-- ── 화면 1 : 오늘의 마음 고르기 ─────────────────────────── -->
   <section class="screen screen--home is-active" id="screen-home" aria-labelledby="home-title">
     <div class="home-head">
-      <p class="overline">오늘의 그림 한 점</p>
+      <div class="home-top">
+        <p class="overline">오늘의 그림 한 점</p>
+        <p class="day-pill"><span id="home-day">오늘</span></p>
+      </div>
       <h1 class="home-title" id="home-title">마음미술관</h1>
       <p class="home-sub">지금 마음과 닿는 그림 한 점을<br class="br-mobile"> 골라드려요</p>
     </div>
@@ -30,7 +33,7 @@
     <div class="mood-list" id="mood-list"></div>
 
     <p class="home-foot">
-      명화 12점 · 메트로폴리탄 미술관·시카고 미술관<br>
+      여덟 가지 마음 · 명화 40점 · 메트로폴리탄 미술관·시카고 미술관<br>
       퍼블릭 도메인(CC0) 이미지
     </p>
   </section>
@@ -42,10 +45,12 @@
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg>
       </button>
       <p class="topbar__label" id="art-category">—</p>
-      <p class="topbar__count" id="art-count" aria-live="polite">1 / 3</p>
+      <p class="topbar__count" id="art-count" aria-live="polite">1 / 5</p>
     </header>
 
     <article class="artwork">
+      <p class="daytag" id="art-day">오늘의 그림</p>
+
       <figure class="frame">
         <div class="frame__mat">
           <img class="frame__img" id="art-image" src="" alt="" width="1600" height="1600" decoding="async">
@@ -59,6 +64,7 @@
       </div>
 
       <p class="curation" id="art-curation"></p>
+      <p class="cheer" id="art-cheer"></p>
       <p class="credit" id="art-credit"></p>
 
       <div class="actions">
